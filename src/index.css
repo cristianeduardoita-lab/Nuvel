@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Georgia&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: system-ui, -apple-system, sans-serif;
+  --font-serif: "Georgia", serif;
+  
+  /* Nuvel Core Palette */
+  --color-nuvel-bg: #f7f3ec;
+  --color-nuvel-surface: #ffffff;
+  --color-nuvel-border: #e8e2d8;
+  --color-nuvel-border-soft: #f0ece4;
+  --color-nuvel-green-dark: #2c4a2c;
+  --color-nuvel-green: #3d6b3d;
+  --color-nuvel-green-light: #a8c5a0;
+  --color-nuvel-green-bg: #f0f5f0;
+  --color-nuvel-text: #4a5a4a;
+  --color-nuvel-muted: #9aaa9a;
+  --color-nuvel-cream-chip: #eee8dc;
+  
+  /* Semantic mappings for simplicity */
+  --color-background: var(--color-nuvel-bg);
+  --color-surface: var(--color-nuvel-surface);
+  --color-border: var(--color-nuvel-border);
+  --color-primary: var(--color-nuvel-green);
+  --color-text: var(--color-nuvel-text);
+  
+  --radius-xl: 10px; /* Cards */
+  --radius-lg: 7px;  /* Nav items/inputs */
+}
+
+@layer base {
+  body {
+    @apply bg-background text-nuvel-text font-sans antialiased text-[13px];
+  }
+  h1, h2, h3 {
+    @apply font-serif text-nuvel-green-dark font-normal;
+  }
+}

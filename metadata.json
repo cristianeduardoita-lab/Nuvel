@@ -1,0 +1,5 @@
+{
+  "name": "NutriFlow",
+  "description": "Plataforma integral para nutricionistas independientes. Gestiona pacientes, agenda, seguimiento clínico y estructuración de planes alimenticios con IA en un solo lugar.",
+  "requestFramePermissions": []
+}
